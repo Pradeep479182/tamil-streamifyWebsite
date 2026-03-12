@@ -1,0 +1,91 @@
+/* ─── Google Fonts ─────────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+/* ─── Reset ────────────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* ─── Scrollbar ────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar        { width: 4px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: #ffffff1a; border-radius: 4px; }
+
+/* ─── Keyframes ────────────────────────────────────────────────────────────── */
+@keyframes spinSlow {
+  from { transform: rotate(0deg);   }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes floatAnim {
+  0%, 100% { transform: translateY(0);   }
+  50%       { transform: translateY(-8px); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0);   }
+}
+
+@keyframes waveBar {
+  0%, 100% { transform: scaleY(0.25); }
+  50%       { transform: scaleY(1);   }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1;   }
+  50%       { opacity: 0.3; }
+}
+
+@keyframes dotPulse {
+  0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+  40%            { transform: scale(1);   opacity: 1;   }
+}
+
+/* ─── Song rows ────────────────────────────────────────────────────────────── */
+.srow:hover            { background: rgba(255,255,255,0.05) !important; }
+.srow:hover .snum      { opacity: 0 !important; }
+.srow:hover .splay     { opacity: 1 !important; }
+.srow:hover .slike     { opacity: 1 !important; }
+
+/* ─── Sidebar nav items ────────────────────────────────────────────────────── */
+.nitem:hover { background: rgba(249,115,22,0.08) !important; color: #fff !important; }
+
+/* ─── Player controls ──────────────────────────────────────────────────────── */
+.cb:hover  { color: #fff !important; transform: scale(1.12); }
+.cb:active { transform: scale(0.92); }
+.pb:hover  { transform: scale(1.08) !important; filter: brightness(1.1); }
+.pb:active { transform: scale(0.95) !important; }
+
+/* ─── Progress bar thumb ───────────────────────────────────────────────────── */
+.pw:hover .pth {
+  opacity: 1 !important;
+  transform: translate(-50%, -50%) scale(1) !important;
+}
+
+/* ─── Volume slider ────────────────────────────────────────────────────────── */
+.vsl {
+  -webkit-appearance: none;
+  height: 4px;
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+}
+.vsl::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* ─── Inputs ───────────────────────────────────────────────────────────────── */
+input[type="text"]   { font-family: inherit; }
+input::placeholder   { color: #444; }
